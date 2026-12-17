@@ -5,12 +5,19 @@
 
 <td width="60%" valign="middle">
 
-# Olá! Sou Selena Lory 👋
+# Hello, world! I'm Selena Lory =)
 
-- 🎓 Estudante de Engenharia de Software
-- 🤖 Estudo **C, C++, C#, HTML, CSS, JavaScript, Linux, Git e GitHub**
-- 💻 Foco em POO, Estruturas de Dados e desenvolvimento web
-- 🚀 Em busca do meu primeiro estágio em Desenvolvimento de Software
+✨Estudante de Engenharia de Software — ingressando no 3º semestre.
+
+✨Conhecimentos em C, C++, C#, HTML, CSS, JavaScript, SQL, Linux, Git e GitHub.
+
+✨Estudos em Programação Orientada a Objetos, Estruturas de Dados, Redes de Computadores e Engenharia de Requisitos.
+
+✨Desenvolvendo projetos práticos e aprimorando minhas habilidades em desenvolvimento de software.
+
+✨Em busca da minha primeira oportunidade em tecnologia, como estagiária ou profissional em início de carreira.
+
+🪄<strong>Portfólio:</strong> <a href="https://selenalory.github.io/meu-portfolio/">Conheça meus projetos</a>✨
 
 </td>
 
