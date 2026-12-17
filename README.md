@@ -7,7 +7,7 @@
 
 # Hello, world! I'm Selena Lory =)
 
-✨Estudante de Engenharia de Software — ingressando no 3º semestre.
+✨Estudante de Engenharia de Software — 3º semestre.
 
 ✨Conhecimentos em C, C++, C#, HTML, CSS, JavaScript, SQL, Linux, Git e GitHub.
 
